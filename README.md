@@ -67,6 +67,10 @@ AI-Cybersecurity-Threat-Intelligence/
 ## Dataset
 The CICIDS2017 dataset is not included in this repository. Users must obtain the dataset separately if they wish to reproduce the training and preprocessing workflow
 
+## Random Forest Classifier
+
+The Random Forest algorithm is used to classify network traffic into different categories, including benign and malicious activities. It uses multiple decision trees to improve prediction accuracy and helps identify potential cybersecurity threats.
+
 ## Applications
 
 - Network traffic monitoring and analysis.
