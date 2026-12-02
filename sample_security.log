@@ -1,0 +1,6 @@
+
+2026-10-22 09:00:01 INFO User logged in successfully
+2026-10-22 09:01:12 WARNING Failed login for user admin
+2026-10-22 09:02:30 ERROR Authentication failure for user test
+2026-10-22 09:03:00 INFO Scheduled backup completed
+2026-10-22 09:04:11 WARNING Account locked after repeated failures

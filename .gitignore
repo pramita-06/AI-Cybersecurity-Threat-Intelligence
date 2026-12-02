@@ -1,0 +1,34 @@
+# Dataset and generated CSV files
+data/
+*.csv
+prepared_dataset*.csv
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Backup files
+app_backup.py
+templates/backup_index.html
+models_backup/
+
+# Generated reports
+reports/
+
+# Keep only the required trained models
+models/*
+!models/anomaly_detector.pkl
+!models/anomaly_scaler.pkl
+!models/anomaly_features.pkl
+!models/threat_classifier_validated.pkl
+!models/label_encoder_validated.pkl
+!models/feature_names_validated.pkl
+
+# Editor files
+.vscode/
+.DS_Store
