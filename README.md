@@ -71,6 +71,9 @@ The CICIDS2017 dataset is not included in this repository. Users must obtain the
 
 The Random Forest algorithm is used to classify network traffic into different categories, including benign and malicious activities. It uses multiple decision trees to improve prediction accuracy and helps identify potential cybersecurity threats.
 
+## Isolation Forest
+
+Isolation Forest is an unsupervised machine learning algorithm used for anomaly detection. It identifies unusual network traffic patterns that may indicate suspicious or potentially malicious activities.
 ## Applications
 
 - Network traffic monitoring and analysis.
