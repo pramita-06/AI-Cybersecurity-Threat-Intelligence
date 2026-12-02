@@ -65,7 +65,15 @@ AI-Cybersecurity-Threat-Intelligence/
    `http://127.0.0.1:5000`
 
 ## Dataset
-The CICIDS2017 dataset is not included in this repository. Users must obtain the dataset separately if they wish to reproduce the training and preprocessing workflow.
+The CICIDS2017 dataset is not included in this repository. Users must obtain the dataset separately if they wish to reproduce the training and preprocessing workflow
+
+## Applications
+
+- Network traffic monitoring and analysis.
+- Detection of suspicious network activities.
+- Identification of potential cyberattacks.
+- Security log analysis.
+- Supporting cybersecurity threat investigation.
 
 ## Team Members
 - G BHARGAVI
